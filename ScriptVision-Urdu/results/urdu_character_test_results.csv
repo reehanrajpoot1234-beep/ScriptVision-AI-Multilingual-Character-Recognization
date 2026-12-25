@@ -1,0 +1,41 @@
+﻿Image Index,Actual Class ID,Actual Character,Actual Class Name,Predicted Class ID,Predicted Character,Predicted Class Name,Confidence Percentage,Correct
+12,0,ا,alif,0,ا,alif,99.97943878173828,True
+257,1,آ,alif mad aa,1,آ,alif mad aa,99.99983215332031,True
+384,2,ب,baa,2,ب,baa,99.99756622314453,True
+472,3,پ,paa,3,پ,paa,99.99970245361328,True
+582,4,ت,taa,4,ت,taa,99.97332763671875,True
+789,5,ٹ,ttaa,5,ٹ,ttaa,99.29393768310547,True
+822,6,ث,seey,6,ث,seey,99.97904968261719,True
+1056,7,ج,jeem,7,ج,jeem,97.98149108886719,True
+1129,8,چ,cheey,8,چ,cheey,99.99993896484375,True
+1258,9,ح,haa1,9,ح,haa1,99.9847183227539,True
+1450,10,خ,khaa,10,خ,khaa,99.99881744384766,True
+1612,11,د,daal,11,د,daal,99.99954986572266,True
+1695,12,ڈ,dhaal,12,ڈ,dhaal,99.99281311035156,True
+1801,13,ذ,zaal,13,ذ,zaal,99.9948959350586,True
+1896,14,ر,raa,14,ر,raa,98.3183364868164,True
+1999,15,ڑ,rhraa,15,ڑ,rhraa,99.99301147460938,True
+2071,16,ز,zaaa,16,ز,zaaa,99.99164581298828,True
+2134,17,ژ,zhaa,17,ژ,zhaa,99.99971008300781,True
+2344,18,س,seen,18,س,seen,99.98802185058594,True
+2412,19,ش,sheen,19,ش,sheen,99.99925231933594,True
+2520,20,ص,swaad,20,ص,swaad,97.12401580810547,True
+2617,21,ض,zwaad,21,ض,zwaad,99.98857879638672,True
+2723,22,ط,twa,22,ط,twa,99.99506378173828,True
+2945,23,ظ,zwaa,23,ظ,zwaa,99.99238586425781,True
+3066,24,ع,ayn,24,ع,ayn,98.93484497070312,True
+3173,25,غ,ghain,25,غ,ghain,99.99641418457031,True
+3264,26,ف,faa,26,ف,faa,99.99805450439453,True
+3438,27,ق,qaaf,27,ق,qaaf,99.99974822998047,True
+3531,28,ک,kaaf,28,ک,kaaf,99.9988784790039,True
+3648,29,گ,gaaf,29,گ,gaaf,99.99858093261719,True
+3768,30,ل,laam,30,ل,laam,99.77027893066406,True
+3853,31,م,meem,31,م,meem,99.9999771118164,True
+3949,32,ن,noon,32,ن,noon,99.99934387207031,True
+4110,33,ں,noonghunna,33,ں,noonghunna,99.96762084960938,True
+4256,34,و,waw,34,و,waw,89.50955200195312,True
+4276,35,ہ,haa2,35,ہ,haa2,99.9999771118164,True
+4473,36,ھ,haa3,36,ھ,haa3,99.97486114501953,True
+4580,37,ء,hamza,37,ء,hamza,99.83207702636719,True
+4629,38,ی,choti yaa,38,ی,choti yaa,99.95771026611328,True
+4761,39,ے,bari yaa,39,ے,bari yaa,99.99944305419922,True

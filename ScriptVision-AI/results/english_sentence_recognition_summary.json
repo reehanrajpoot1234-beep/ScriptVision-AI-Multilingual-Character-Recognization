@@ -1,0 +1,19 @@
+{
+    "sentences_tested": 12,
+    "total_reference_words": 33,
+    "total_reference_characters": 203,
+    "strict_sentence_accuracy": 0.3333333333333333,
+    "case_insensitive_sentence_accuracy": 0.3333333333333333,
+    "word_count_accuracy": 1.0,
+    "character_count_accuracy": 1.0,
+    "character_error_rate": 0.11822660098522167,
+    "word_error_rate": 0.3939393939393939,
+    "case_insensitive_character_error_rate": 0.059113300492610835,
+    "average_confidence": 0.9021891520684646,
+    "recognition_mode": "enhanced",
+    "automatic_word_spacing": true,
+    "connected_cursive_supported": false,
+    "multiline_supported": false,
+    "test_type": "Synthetic sentences assembled from EMNIST test characters",
+    "case_mode_selection": "Selected using known test sentence casing"
+}

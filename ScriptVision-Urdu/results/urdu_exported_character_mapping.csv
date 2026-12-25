@@ -1,0 +1,41 @@
+﻿Class ID,Dataset Class,Urdu Character,Unicode,Verification Status
+0,alif,ا,U+0627,Pending visual confirmation
+1,alif mad aa,آ,U+0622,Pending visual confirmation
+2,baa,ب,U+0628,Pending visual confirmation
+3,paa,پ,U+067E,Pending visual confirmation
+4,taa,ت,U+062A,Pending visual confirmation
+5,ttaa,ٹ,U+0679,Pending visual confirmation
+6,seey,ث,U+062B,Pending visual confirmation
+7,jeem,ج,U+062C,Pending visual confirmation
+8,cheey,چ,U+0686,Pending visual confirmation
+9,haa1,ح,U+062D,Pending visual confirmation
+10,khaa,خ,U+062E,Pending visual confirmation
+11,daal,د,U+062F,Pending visual confirmation
+12,dhaal,ڈ,U+0688,Pending visual confirmation
+13,zaal,ذ,U+0630,Pending visual confirmation
+14,raa,ر,U+0631,Pending visual confirmation
+15,rhraa,ڑ,U+0691,Pending visual confirmation
+16,zaaa,ز,U+0632,Pending visual confirmation
+17,zhaa,ژ,U+0698,Pending visual confirmation
+18,seen,س,U+0633,Pending visual confirmation
+19,sheen,ش,U+0634,Pending visual confirmation
+20,swaad,ص,U+0635,Pending visual confirmation
+21,zwaad,ض,U+0636,Pending visual confirmation
+22,twa,ط,U+0637,Pending visual confirmation
+23,zwaa,ظ,U+0638,Pending visual confirmation
+24,ayn,ع,U+0639,Pending visual confirmation
+25,ghain,غ,U+063A,Pending visual confirmation
+26,faa,ف,U+0641,Pending visual confirmation
+27,qaaf,ق,U+0642,Pending visual confirmation
+28,kaaf,ک,U+06A9,Pending visual confirmation
+29,gaaf,گ,U+06AF,Pending visual confirmation
+30,laam,ل,U+0644,Pending visual confirmation
+31,meem,م,U+0645,Pending visual confirmation
+32,noon,ن,U+0646,Pending visual confirmation
+33,noonghunna,ں,U+06BA,Pending visual confirmation
+34,waw,و,U+0648,Pending visual confirmation
+35,haa2,ہ,U+06C1,Pending visual confirmation
+36,haa3,ھ,U+06BE,Pending visual confirmation
+37,hamza,ء,U+0621,Pending visual confirmation
+38,choti yaa,ی,U+06CC,Pending visual confirmation
+39,bari yaa,ے,U+06D2,Pending visual confirmation

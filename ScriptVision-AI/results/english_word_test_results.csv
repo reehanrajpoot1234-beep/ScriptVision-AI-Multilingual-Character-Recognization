@@ -1,0 +1,13 @@
+Actual Word,Predicted Word,Expected Characters,Detected Characters,Segmentation Correct,Confidence (%),Strict Correct,Case Insensitive Correct,Case Mode
+HELLO,HELLO,5,5,True,78.27371330261231,True,True,uppercase
+PAKISTAN,PAKISTAN,8,8,True,97.3446798324585,True,True,uppercase
+WORLD,WORLD,5,5,True,99.91950988769531,True,True,uppercase
+AI,AI,2,2,True,84.67380905151367,True,True,uppercase
+DEEP,DEEP,4,4,True,99.94582557678223,True,True,uppercase
+LEARNING,LEARNING,8,8,True,95.15226078033447,True,True,uppercase
+University,UniverSItY,10,10,True,90.11408309936523,False,True,auto
+Computer,COMPUter,8,8,True,81.80967092514038,False,True,auto
+ScriptVision,SChlptVISiOn,12,12,True,76.87597878774007,False,False,auto
+Python,PYthDn,6,6,True,78.17032114664714,False,False,auto
+hello,helfo,5,5,True,81.04326095581055,False,False,lowercase
+vision,visgon,6,6,True,88.72417004903157,False,False,lowercase

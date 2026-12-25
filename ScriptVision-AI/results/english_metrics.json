@@ -1,0 +1,98 @@
+{
+    "model_name": "Advanced English CNN",
+    "dataset": "EMNIST ByClass",
+    "number_of_classes": 52,
+    "test_images": 58405,
+    "selected_model_path": "/content/drive/MyDrive/ScriptVision_AI/checkpoints/english_advanced_best.keras",
+    "best_validation_accuracy": 0.8728534995749504,
+    "default_mode": "standard",
+    "enhanced_mode": "tta",
+    "original_test_accuracy": 0.792397911137745,
+    "test_accuracy": 0.8724766715178495,
+    "test_loss": 0.33516814753017365,
+    "weighted_precision": 0.8671094120453633,
+    "weighted_recall": 0.8724766715178495,
+    "weighted_f1_score": 0.8530272792451802,
+    "macro_precision": 0.8274626336849729,
+    "macro_recall": 0.7586567409595397,
+    "macro_f1_score": 0.7553565837378924,
+    "case_insensitive_accuracy": 0.959626744285592,
+    "enhanced_metrics": {
+        "test_accuracy": 0.8742230973375568,
+        "test_loss": 0.32866960140217877,
+        "weighted_precision": 0.8687097816746802,
+        "weighted_recall": 0.8742230973375568,
+        "weighted_f1_score": 0.8547741808769801,
+        "macro_precision": 0.8310715515236544,
+        "macro_recall": 0.7612941542985101,
+        "macro_f1_score": 0.7585131937931846,
+        "case_insensitive_accuracy": 0.9604143480866364
+    },
+    "enhanced_validation_accuracy": 0.87390195522811,
+    "tta_transforms": [
+        [
+            "Original",
+            0.0,
+            0.0,
+            0.0,
+            1.0
+        ],
+        [
+            "Left Shift",
+            -1.0,
+            0.0,
+            0.0,
+            1.0
+        ],
+        [
+            "Right Shift",
+            1.0,
+            0.0,
+            0.0,
+            1.0
+        ],
+        [
+            "Up Shift",
+            0.0,
+            -1.0,
+            0.0,
+            1.0
+        ],
+        [
+            "Down Shift",
+            0.0,
+            1.0,
+            0.0,
+            1.0
+        ],
+        [
+            "Left Rotation",
+            0.0,
+            0.0,
+            -3.0,
+            1.0
+        ],
+        [
+            "Right Rotation",
+            0.0,
+            0.0,
+            3.0,
+            1.0
+        ],
+        [
+            "Zoom In",
+            0.0,
+            0.0,
+            0.0,
+            1.03
+        ],
+        [
+            "Zoom Out",
+            0.0,
+            0.0,
+            0.0,
+            0.97
+        ]
+    ],
+    "test_accuracy_improvement_pp": 8.007876038010442
+}

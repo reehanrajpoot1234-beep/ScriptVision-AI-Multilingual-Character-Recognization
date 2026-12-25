@@ -1,0 +1,57 @@
+Category,File,Exists,Size Bytes,Verified
+Models,models/arabic_model.keras,True,6822123,True
+Models,models/arabic_labels.json,True,440,True
+Models,models/arabic_config.json,True,3016,True
+Checkpoints,checkpoints/arabic_best_model.keras,True,20192314,True
+Checkpoints,checkpoints/arabic_latest_model.keras,True,20192313,True
+Dataset,datasets/ahcd/ahcd_download_manifest.json,True,3554,True
+Dataset,datasets/ahcd/arabic_preprocessing_indices.npz,True,35704,True
+Results,results/arabic_dataset_distribution.csv,True,693,True
+Results,results/arabic_dataset_info.json,True,2630,True
+Results,results/arabic_visualization_summary.json,True,860,True
+Results,results/arabic_final_class_distribution.csv,True,795,True
+Results,results/arabic_preprocessing_info.json,True,949,True
+Results,results/arabic_model_architecture.json,True,35377,True
+Results,results/arabic_model_summary.txt,True,13285,True
+Results,results/arabic_model_configuration.json,True,1731,True
+Results,results/arabic_training_configuration.json,True,976,True
+Results,results/arabic_training_log.csv,True,5553,True
+Results,results/arabic_training_history.csv,True,5317,True
+Results,results/arabic_training_summary.json,True,1025,True
+Results,results/arabic_metrics.json,True,1211,True
+Results,results/arabic_evaluation_metrics.csv,True,335,True
+Results,results/arabic_classification_report.csv,True,1845,True
+Results,results/arabic_confusion_matrix.csv,True,1847,True
+Results,results/arabic_class_accuracy.csv,True,1029,True
+Results,results/arabic_confusion_pairs.csv,True,726,True
+Results,results/arabic_test_predictions.csv,True,101317,True
+Results,results/arabic_model_selection.json,True,1586,True
+Results,results/arabic_final_performance.csv,True,238,True
+Results,results/arabic_validation_class_accuracy.csv,True,776,True
+Results,results/arabic_export_summary.json,True,1441,True
+Results,results/arabic_character_test_results.csv,True,1268,True
+Results,results/arabic_external_test_results.csv,True,1048,True
+Results,results/arabic_top3_predictions.csv,True,136,True
+Results,results/arabic_recognition_summary.json,True,1103,True
+Graphs,graphs/arabic_orientation_comparison.png,True,85493,True
+Graphs,graphs/arabic_character_samples.png,True,125524,True
+Graphs,graphs/arabic_handwriting_variations.png,True,185687,True
+Graphs,graphs/arabic_class_distribution.png,True,129301,True
+Graphs,graphs/arabic_dataset_split.png,True,69264,True
+Graphs,graphs/arabic_pixel_distribution.png,True,52947,True
+Graphs,graphs/arabic_preprocessed_samples.png,True,117178,True
+Graphs,graphs/arabic_final_dataset_split.png,True,84297,True
+Graphs,graphs/arabic_accuracy.png,True,116478,True
+Graphs,graphs/arabic_loss.png,True,95379,True
+Graphs,graphs/arabic_confusion_matrix.png,True,221898,True
+Graphs,graphs/arabic_class_accuracy.png,True,136557,True
+Graphs,graphs/arabic_model_performance.png,True,69612,True
+Graphs,graphs/arabic_character_predictions.png,True,208104,True
+Graphs,graphs/arabic_external_preprocessing.png,True,189010,True
+Graphs,graphs/arabic_incorrect_predictions.png,True,170902,True
+Previous Models,models/digit_model.keras,True,3586440,True
+Previous Models,models/digit_labels.json,True,142,True
+Previous Models,models/english_model.keras,True,4993403,True
+Previous Models,models/english_balanced_model.keras,True,14731272,True
+Previous Models,models/english_labels.json,True,772,True
+Previous Models,models/english_config.json,True,3000,True

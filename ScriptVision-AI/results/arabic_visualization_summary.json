@@ -1,0 +1,27 @@
+{
+    "project_name": "ScriptVision AI",
+    "dataset": "AHCD",
+    "phase": 3,
+    "total_classes": 28,
+    "representative_samples": 140,
+    "samples_per_class": 5,
+    "training_images": 13440,
+    "testing_images": 3360,
+    "mean_border_intensity": 0.1897303989955357,
+    "mean_pixel_intensity": 13.481969560895648,
+    "dark_background_fraction": 1.0,
+    "estimated_background": "Black",
+    "estimated_foreground": "White",
+    "orientation_comparison_generated": true,
+    "orientation_confirmed": false,
+    "label_mapping_confirmed": false,
+    "images_modified": false,
+    "graphs_saved": [
+        "arabic_orientation_comparison.png",
+        "arabic_character_samples.png",
+        "arabic_handwriting_variations.png",
+        "arabic_class_distribution.png",
+        "arabic_dataset_split.png",
+        "arabic_pixel_distribution.png"
+    ]
+}

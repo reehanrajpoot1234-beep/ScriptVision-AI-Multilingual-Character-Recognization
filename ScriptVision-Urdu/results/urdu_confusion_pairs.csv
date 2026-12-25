@@ -1,0 +1,34 @@
+Actual Class,Predicted Class,Incorrect Predictions
+jeem,cheey,10
+faa,qaaf,5
+baa,paa,3
+waw,hamza,2
+rhraa,zhaa,2
+zwaad,swaad,2
+kaaf,gaaf,2
+kaaf,ttaa,2
+seey,zhaa,2
+alif,raa,1
+ttaa,seey,1
+taa,gaaf,1
+haa1,khaa,1
+seey,taa,1
+taa,seey,1
+alif mad aa,paa,1
+alif,hamza,1
+twa,zwaa,1
+zwaad,sheen,1
+zaaa,zhaa,1
+daal,waw,1
+kaaf,rhraa,1
+kaaf,laam,1
+laam,kaaf,1
+ghain,ayn,1
+laam,noonghunna,1
+noon,faa,1
+noonghunna,laam,1
+noon,qaaf,1
+noonghunna,noon,1
+noonghunna,choti yaa,1
+haa3,paa,1
+bari yaa,ayn,1

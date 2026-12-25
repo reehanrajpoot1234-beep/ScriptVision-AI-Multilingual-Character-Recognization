@@ -1,0 +1,521 @@
+
+{% extends "base.html" %}
+
+{% block title %}About Project{% endblock %}
+{% block page_name %}About Project{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <div>
+        <div class="eyebrow">DEEP LEARNING PROJECT</div>
+        <h1>About ScriptVision AI</h1>
+        <p>Intelligent multilingual handwriting recognition system.</p>
+    </div>
+    <div class="outline-badge">Version 1.0</div>
+</section>
+
+<section class="about-hero">
+
+    <div class="about-hero-label">
+        ARTIFICIAL INTELLIGENCE & DEEP LEARNING
+    </div>
+
+    <h1>ScriptVision AI</h1>
+
+    <h2>
+        Multilingual Handwritten Text and Digit Recognition
+        Using Deep Learning
+    </h2>
+
+    <p>
+        ScriptVision AI is an intelligent handwriting recognition
+        application that converts handwritten digits and characters
+        into digital text using independently trained Convolutional
+        Neural Networks and computer vision techniques.
+    </p>
+
+    <div class="about-tags">
+        <span>Deep Learning</span>
+        <span>Computer Vision</span>
+        <span>Multilingual Recognition</span>
+        <span>Offline Processing</span>
+    </div>
+
+</section>
+
+<section class="about-stats">
+
+    <article class="about-stat">
+        <strong>4</strong>
+        <span>Trained CNN Models</span>
+    </article>
+
+    <article class="about-stat">
+        <strong>130</strong>
+        <span>Total Model Classes</span>
+    </article>
+
+    <article class="about-stat">
+        <strong>4</strong>
+        <span>Recognition Categories</span>
+    </article>
+
+    <article class="about-stat">
+        <strong>CNN</strong>
+        <span>Deep Learning Architecture</span>
+    </article>
+
+</section>
+
+<section class="section-heading">
+    <div>
+        <h2>Project Overview</h2>
+        <p>Problem statement, proposed solution and objectives.</p>
+    </div>
+</section>
+
+<section class="about-grid">
+
+    <article class="workspace-panel about-card">
+
+        <div class="about-card-number">01</div>
+
+        <h2>Problem Statement</h2>
+
+        <p>
+            Manual conversion of handwritten information into digital
+            text is time-consuming and susceptible to human errors.
+            Recognition becomes more challenging when different writing
+            styles, languages and character shapes are involved.
+        </p>
+
+    </article>
+
+    <article class="workspace-panel about-card">
+
+        <div class="about-card-number">02</div>
+
+        <h2>Proposed Solution</h2>
+
+        <p>
+            ScriptVision AI combines trained CNN models, image
+            preprocessing and character segmentation to recognize
+            handwritten input through a unified web application.
+        </p>
+
+    </article>
+
+</section>
+
+<section class="section-heading">
+    <div>
+        <h2>Project Objectives</h2>
+        <p>Primary goals of the recognition system.</p>
+    </div>
+</section>
+
+<article class="workspace-panel">
+
+    <ul class="about-list">
+        <li>Develop four independent deep learning recognition models.</li>
+        <li>Recognize single and multiple separated handwritten digits.</li>
+        <li>Recognize English characters, words and single-line sentences.</li>
+        <li>Recognize isolated Arabic and Urdu characters.</li>
+        <li>Apply computer vision for preprocessing and segmentation.</li>
+        <li>Provide confidence scores and Top-3 predictions.</li>
+        <li>Visualize model training and evaluation performance.</li>
+        <li>Provide a responsive and locally executable application.</li>
+    </ul>
+
+</article>
+
+<section class="section-heading">
+    <div>
+        <h2>System Architecture</h2>
+        <p>End-to-end handwriting recognition workflow.</p>
+    </div>
+</section>
+
+<article class="workspace-panel">
+
+    <div class="about-workflow">
+
+        <div class="workflow-node">
+            <span class="workflow-index">01</span>
+            <h3>User Input</h3>
+            <p>Drawing canvas or uploaded handwriting image</p>
+        </div>
+
+        <div class="workflow-arrow">&#8595;</div>
+
+        <div class="workflow-node">
+            <span class="workflow-index">02</span>
+            <h3>Image Preprocessing</h3>
+            <p>Grayscale, background correction and thresholding</p>
+        </div>
+
+        <div class="workflow-arrow">&#8595;</div>
+
+        <div class="workflow-node">
+            <span class="workflow-index">03</span>
+            <h3>Character Segmentation</h3>
+            <p>
+                Detect separated digits and English characters
+                when multiple-character recognition is selected
+            </p>
+        </div>
+
+        <div class="workflow-arrow">&#8595;</div>
+
+        <div class="workflow-node">
+            <span class="workflow-index">04</span>
+            <h3>Normalization</h3>
+            <p>Crop, resize, center and normalize pixel values</p>
+        </div>
+
+        <div class="workflow-arrow">&#8595;</div>
+
+        <div class="workflow-models">
+
+            <div class="workflow-model">
+                <strong>Digit CNN</strong>
+                <span>28 × 28</span>
+            </div>
+
+            <div class="workflow-model">
+                <strong>English CNN</strong>
+                <span>28 × 28</span>
+            </div>
+
+            <div class="workflow-model">
+                <strong>Arabic CNN</strong>
+                <span>32 × 32</span>
+            </div>
+
+            <div class="workflow-model">
+                <strong>Urdu CNN</strong>
+                <span>32 × 32</span>
+            </div>
+
+        </div>
+
+        <div class="workflow-arrow">&#8595;</div>
+
+        <div class="workflow-node workflow-output">
+            <span class="workflow-index">05</span>
+            <h3>Recognition Output</h3>
+            <p>Digital text, confidence and character-level analysis</p>
+        </div>
+
+    </div>
+
+</article>
+
+<section class="section-heading">
+    <div>
+        <h2>Deep Learning Methodology</h2>
+        <p>Core building blocks of the trained CNN models.</p>
+    </div>
+</section>
+
+<article class="workspace-panel">
+
+    <div class="cnn-pipeline">
+
+        <div class="cnn-stage">Input Image</div>
+        <div class="cnn-arrow">&#8594;</div>
+
+        <div class="cnn-stage">Convolution</div>
+        <div class="cnn-arrow">&#8594;</div>
+
+        <div class="cnn-stage">ReLU & Pooling</div>
+        <div class="cnn-arrow">&#8594;</div>
+
+        <div class="cnn-stage">Dense Layers</div>
+        <div class="cnn-arrow">&#8594;</div>
+
+        <div class="cnn-stage cnn-output">Softmax</div>
+
+    </div>
+
+    <div class="about-grid cnn-details">
+
+        <div class="cnn-detail">
+            <h3>Convolutional Layers</h3>
+            <p>
+                Extract spatial features such as edges,
+                curves and handwritten character patterns.
+            </p>
+        </div>
+
+        <div class="cnn-detail">
+            <h3>ReLU Activation</h3>
+            <p>
+                Introduces non-linearity so that the network
+                can learn complex visual features.
+            </p>
+        </div>
+
+        <div class="cnn-detail">
+            <h3>Pooling Layers</h3>
+            <p>
+                Reduce spatial dimensions while retaining
+                important extracted features.
+            </p>
+        </div>
+
+        <div class="cnn-detail">
+            <h3>Batch Normalization</h3>
+            <p>
+                Helps stabilize neural network training.
+            </p>
+        </div>
+
+        <div class="cnn-detail">
+            <h3>Dropout</h3>
+            <p>
+                Reduces overfitting by randomly disabling
+                selected activations during training.
+            </p>
+        </div>
+
+        <div class="cnn-detail">
+            <h3>Softmax Classification</h3>
+            <p>
+                Produces a probability distribution across
+                the supported character classes.
+            </p>
+        </div>
+
+    </div>
+
+</article>
+
+<section class="section-heading">
+    <div>
+        <h2>Training Datasets</h2>
+        <p>Public datasets used to train the recognition models.</p>
+    </div>
+</section>
+
+<article class="workspace-panel about-table-wrapper">
+
+    <table class="about-table">
+
+        <thead>
+            <tr>
+                <th>Model</th>
+                <th>Dataset</th>
+                <th>Classes</th>
+                <th>Input Shape</th>
+                <th>Recognition Scope</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Digit CNN</td>
+                <td>MNIST</td>
+                <td>10</td>
+                <td>28 × 28 × 1</td>
+                <td>Digits and numbers</td>
+            </tr>
+
+            <tr>
+                <td>English CNN</td>
+                <td>EMNIST ByClass</td>
+                <td>52</td>
+                <td>28 × 28 × 1</td>
+                <td>Uppercase and lowercase letters</td>
+            </tr>
+
+            <tr>
+                <td>Arabic CNN</td>
+                <td>AHCD</td>
+                <td>28</td>
+                <td>32 × 32 × 1</td>
+                <td>Isolated Arabic characters</td>
+            </tr>
+
+            <tr>
+                <td>Urdu CNN</td>
+                <td>UHaT</td>
+                <td>40</td>
+                <td>32 × 32 × 1</td>
+                <td>Isolated Urdu characters</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</article>
+
+<section class="section-heading">
+    <div>
+        <h2>Technology Stack</h2>
+        <p>Frameworks, libraries and development tools.</p>
+    </div>
+</section>
+
+<section class="technology-grid">
+
+    <article class="workspace-panel technology-card">
+        <div class="technology-icon">PY</div>
+        <h3>Python</h3>
+        <p>Core application and model development</p>
+    </article>
+
+    <article class="workspace-panel technology-card">
+        <div class="technology-icon">TF</div>
+        <h3>TensorFlow</h3>
+        <p>Deep learning and model inference</p>
+    </article>
+
+    <article class="workspace-panel technology-card">
+        <div class="technology-icon">K</div>
+        <h3>Keras</h3>
+        <p>CNN architecture and model training</p>
+    </article>
+
+    <article class="workspace-panel technology-card">
+        <div class="technology-icon">CV</div>
+        <h3>OpenCV</h3>
+        <p>Image preprocessing and segmentation</p>
+    </article>
+
+    <article class="workspace-panel technology-card">
+        <div class="technology-icon">FL</div>
+        <h3>Flask</h3>
+        <p>Web application and REST APIs</p>
+    </article>
+
+    <article class="workspace-panel technology-card">
+        <div class="technology-icon">NP</div>
+        <h3>NumPy</h3>
+        <p>Numerical and image array processing</p>
+    </article>
+
+    <article class="workspace-panel technology-card">
+        <div class="technology-icon">JS</div>
+        <h3>Web Technologies</h3>
+        <p>HTML, CSS and JavaScript interface</p>
+    </article>
+
+    <article class="workspace-panel technology-card">
+        <div class="technology-icon">GPU</div>
+        <h3>Google Colab</h3>
+        <p>Cloud-based GPU model training</p>
+    </article>
+
+</section>
+
+<section class="section-heading">
+    <div>
+        <h2>Application Features</h2>
+    </div>
+</section>
+
+<section class="about-grid">
+
+    <article class="workspace-panel">
+
+        <h3 class="about-subheading">Recognition Features</h3>
+
+        <ul class="about-list">
+            <li>Automatic single and multiple digit recognition</li>
+            <li>English uppercase and lowercase recognition</li>
+            <li>English word and single-line sentence recognition</li>
+            <li>Isolated Arabic and Urdu character recognition</li>
+            <li>Image upload and interactive drawing canvas</li>
+            <li>Input validation and confidence warnings</li>
+        </ul>
+
+    </article>
+
+    <article class="workspace-panel">
+
+        <h3 class="about-subheading">Analysis Features</h3>
+
+        <ul class="about-list">
+            <li>Character-level confidence scores</li>
+            <li>Top-3 predicted character classes</li>
+            <li>Character segmentation visualization</li>
+            <li>Training and validation performance graphs</li>
+            <li>Confusion matrices and evaluation reports</li>
+            <li>Editable output and downloadable digital text</li>
+        </ul>
+
+    </article>
+
+</section>
+
+<section class="section-heading">
+    <div>
+        <h2>Limitations & Future Enhancements</h2>
+    </div>
+</section>
+
+<section class="about-grid">
+
+    <article class="workspace-panel">
+
+        <h3 class="about-subheading">Current Limitations</h3>
+
+        <ul class="about-list limitation-list">
+            <li>Connected cursive handwriting is not supported.</li>
+            <li>English characters and digits must be clearly separated.</li>
+            <li>Arabic and Urdu recognition is limited to isolated characters.</li>
+            <li>Multi-line document recognition is not supported.</li>
+            <li>Similar uppercase and lowercase letters may be confused.</li>
+            <li>Model confidence does not guarantee prediction correctness.</li>
+            <li>Urdu Unicode mapping and orientation require further verification.</li>
+            <li>Urdu metrics use a cleaned official test subset.</li>
+        </ul>
+
+    </article>
+
+    <article class="workspace-panel">
+
+        <h3 class="about-subheading">Future Enhancements</h3>
+
+        <ul class="about-list">
+            <li>CNN-BiLSTM-CTC sequence recognition</li>
+            <li>Connected Urdu and Arabic word recognition</li>
+            <li>Full handwritten document recognition</li>
+            <li>Context-aware spelling correction</li>
+            <li>Expanded real-world handwriting datasets</li>
+            <li>Mobile application deployment</li>
+            <li>Improved recognition of touching characters</li>
+        </ul>
+
+    </article>
+
+</section>
+
+<section class="about-footer">
+
+    <h2>ScriptVision AI</h2>
+
+    <p>
+        An academic deep learning project integrating computer
+        vision, multilingual classification and web technologies.
+    </p>
+
+    <div class="about-footer-actions">
+
+        <a href="/recognition" class="btn btn-primary">
+            Try Recognition
+        </a>
+
+        <a href="/evaluation" class="btn btn-secondary">
+            View Model Evaluation
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}

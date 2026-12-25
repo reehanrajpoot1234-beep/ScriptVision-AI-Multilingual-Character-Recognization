@@ -1,0 +1,8 @@
+﻿Class ID,Actual Character,Actual Name,Predicted Character,Predicted Name,Confidence (%),Correct,Image Path
+0,ا,Alif,ا,Alif,95.45491027832031,True,/content/drive/MyDrive/ScriptVision_AI/results/arabic_external_test_images/arabic_class_00.png
+1,ب,Ba,ب,Ba,99.99983215332031,True,/content/drive/MyDrive/ScriptVision_AI/results/arabic_external_test_images/arabic_class_01.png
+2,ت,Ta,ت,Ta,73.25299835205078,True,/content/drive/MyDrive/ScriptVision_AI/results/arabic_external_test_images/arabic_class_02.png
+4,ج,Jim,ج,Jim,97.70378875732422,True,/content/drive/MyDrive/ScriptVision_AI/results/arabic_external_test_images/arabic_class_04.png
+12,ش,Shin,ش,Shin,99.9979019165039,True,/content/drive/MyDrive/ScriptVision_AI/results/arabic_external_test_images/arabic_class_12.png
+22,ل,Lam,ل,Lam,99.99993896484375,True,/content/drive/MyDrive/ScriptVision_AI/results/arabic_external_test_images/arabic_class_22.png
+27,ي,Ya,ي,Ya,97.45591735839844,True,/content/drive/MyDrive/ScriptVision_AI/results/arabic_external_test_images/arabic_class_27.png

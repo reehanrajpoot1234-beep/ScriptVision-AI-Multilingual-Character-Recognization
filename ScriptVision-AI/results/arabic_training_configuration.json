@@ -1,0 +1,23 @@
+{
+    "project_name": "ScriptVision AI",
+    "phase": 3,
+    "model_name": "ScriptVision_Advanced_Arabic_CNN",
+    "dataset": "AHCD",
+    "maximum_epochs": 40,
+    "batch_size": 128,
+    "training_images": 12096,
+    "validation_images": 1344,
+    "testing_images": 3360,
+    "initial_learning_rate": 0.001,
+    "minimum_learning_rate": 1e-06,
+    "early_stopping_patience": 10,
+    "learning_rate_patience": 4,
+    "learning_rate_reduction_factor": 0.5,
+    "best_model_monitor": "val_accuracy",
+    "best_model_path": "/content/drive/MyDrive/ScriptVision_AI/checkpoints/arabic_best_model.keras",
+    "latest_model_path": "/content/drive/MyDrive/ScriptVision_AI/checkpoints/arabic_latest_model.keras",
+    "backup_directory": "/content/drive/MyDrive/ScriptVision_AI/checkpoints/arabic_training_backup",
+    "training_log": "/content/drive/MyDrive/ScriptVision_AI/results/arabic_training_log.csv",
+    "orientation_transform": "transpose",
+    "training_status": "completed"
+}

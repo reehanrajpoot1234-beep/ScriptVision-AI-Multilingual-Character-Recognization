@@ -1,0 +1,12 @@
+{
+    "baseline_validation_accuracy": 0.7896571159362793,
+    "learning_rate": 0.0001,
+    "maximum_epochs": 20,
+    "batch_size": 128,
+    "rotation": 0.02,
+    "translation": 0.04,
+    "zoom": 0.05,
+    "maximum_dropout": 0.25,
+    "class_weight_strategy": "square_root_balanced",
+    "number_of_classes": 52
+}

@@ -1,0 +1,154 @@
+
+{% extends "base.html" %}
+
+{% block title %}Model Evaluation{% endblock %}
+{% block page_name %}Model Evaluation{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <div>
+        <div class="eyebrow">DEEP LEARNING ANALYTICS</div>
+        <h1>Model Performance & Analytics</h1>
+        <p>Explore training results, evaluation metrics and model performance.</p>
+    </div>
+    <div class="outline-badge">Training Reports</div>
+</section>
+
+<div class="workspace-panel" id="evaluation-loading">
+    Loading saved model evaluation reports...
+</div>
+
+<div class="error-message" id="evaluation-error" hidden></div>
+
+<div id="evaluation-content" hidden>
+
+    <section class="evaluation-overview" id="evaluation-overview"></section>
+
+    <section class="section-heading">
+        <div>
+            <h2>Comparative Model Performance</h2>
+            <p>Reported test accuracy across the four CNN models.</p>
+        </div>
+    </section>
+
+    <article class="workspace-panel">
+
+        <div class="comparison-chart" id="comparison-chart"></div>
+
+        <p class="evaluation-note">
+            Models were evaluated on different datasets and classification
+            tasks. Accuracy values are descriptive and are not a controlled
+            comparison of model architectures.
+        </p>
+
+    </article>
+
+    <section class="section-heading">
+        <div>
+            <h2>Individual Model Analysis</h2>
+            <p>Select a model to explore its evaluation results.</p>
+        </div>
+    </section>
+
+    <div class="evaluation-tabs">
+
+        <button class="evaluation-tab active" data-eval-model="digit">
+            Digit CNN
+        </button>
+
+        <button class="evaluation-tab" data-eval-model="english">
+            English CNN
+        </button>
+
+        <button class="evaluation-tab" data-eval-model="arabic">
+            Arabic CNN
+        </button>
+
+        <button class="evaluation-tab" data-eval-model="urdu">
+            Urdu CNN
+        </button>
+
+    </div>
+
+    <article class="workspace-panel evaluation-model-heading">
+
+        <div>
+            <div class="eyebrow">SELECTED MODEL</div>
+            <h2 id="evaluation-model-name"></h2>
+            <p id="evaluation-dataset-name"></p>
+        </div>
+
+        <div class="outline-badge">CNN Architecture</div>
+
+    </article>
+
+    <section class="section-heading">
+        <div>
+            <h2>Evaluation Metrics</h2>
+            <p>Performance measurements from saved reports.</p>
+        </div>
+    </section>
+
+    <div class="evaluation-metrics" id="evaluation-metrics"></div>
+
+    <section class="section-heading">
+        <div>
+            <h2>Dataset Information</h2>
+            <p>Dataset distribution and model input specifications.</p>
+        </div>
+    </section>
+
+    <div class="evaluation-metrics" id="evaluation-dataset"></div>
+
+    <section class="section-heading">
+        <div>
+            <h2>Training & Evaluation Graphs</h2>
+            <p>Original visualizations exported during model training.</p>
+        </div>
+    </section>
+
+    <div class="evaluation-graphs" id="evaluation-graphs"></div>
+
+    <section class="section-heading">
+        <div>
+            <h2>Download Evaluation Reports</h2>
+            <p>Original JSON and CSV files generated during training.</p>
+        </div>
+    </section>
+
+    <article class="workspace-panel">
+
+        <div class="evaluation-reports" id="evaluation-reports"></div>
+
+    </article>
+
+    <section class="section-heading">
+        <div>
+            <h2>Evaluation Notes</h2>
+        </div>
+    </section>
+
+    <article class="workspace-panel">
+        <div id="evaluation-notes" class="evaluation-notes"></div>
+        <div id="evaluation-sources" class="evaluation-note"></div>
+    </article>
+
+</div>
+
+<dialog id="graph-dialog" class="graph-dialog">
+
+    <div class="graph-dialog-header">
+        <h3 id="graph-dialog-title">Evaluation Graph</h3>
+        <button class="tool-button" id="close-graph-dialog">Close</button>
+    </div>
+
+    <img id="graph-dialog-image" alt="Expanded evaluation graph">
+
+</dialog>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/evaluation.js') }}"></script>
+{% endblock %}

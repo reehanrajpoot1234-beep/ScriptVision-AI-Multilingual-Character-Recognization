@@ -1,0 +1,7 @@
+Recognition Mode,Case Mode,Prediction,Confidence (%)
+standard,auto,h,99.98038482666016
+standard,uppercase,H,99.98039245605469
+standard,lowercase,h,99.98039245605469
+enhanced,auto,h,99.98021697998047
+enhanced,uppercase,H,99.980224609375
+enhanced,lowercase,h,99.980224609375

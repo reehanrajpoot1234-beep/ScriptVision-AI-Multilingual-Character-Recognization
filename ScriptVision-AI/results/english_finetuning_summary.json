@@ -1,0 +1,10 @@
+{
+    "baseline_validation_accuracy": 0.7896571159362793,
+    "finetuned_validation_accuracy": 0.8637574315071106,
+    "improvement_percentage_points": 7.41003155708313,
+    "best_epoch": 20,
+    "completed_epochs": 20,
+    "training_duration_minutes": 28.127912338574728,
+    "number_of_classes": 52,
+    "best_model_path": "/content/drive/MyDrive/ScriptVision_AI/checkpoints/english_finetuned_best.keras"
+}

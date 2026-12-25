@@ -1,0 +1,11 @@
+Metric,Percentage
+Best Training Accuracy,98.87565970420836
+Best Validation Accuracy,97.6934552192688
+Test Accuracy,97.94642857142857
+Top-3 Accuracy,99.82143044471741
+Weighted Precision,97.96994182711812
+Weighted Recall,97.94642857142857
+Weighted F1-Score,97.94105471131408
+Macro F1-Score,97.9410547113141
+Sample Recognition Accuracy,100.0
+Simulated External Accuracy,100.0

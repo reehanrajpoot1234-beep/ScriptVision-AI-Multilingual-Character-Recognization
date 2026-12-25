@@ -1,0 +1,41 @@
+{
+    "project_name": "ScriptVision AI",
+    "phase": 3,
+    "language": "Arabic",
+    "model_path": "/content/drive/MyDrive/ScriptVision_AI/models/arabic_model.keras",
+    "labels_path": "/content/drive/MyDrive/ScriptVision_AI/models/arabic_labels.json",
+    "configuration_path": "/content/drive/MyDrive/ScriptVision_AI/models/arabic_config.json",
+    "model_size_mb": 6.5060834884643555,
+    "model_sha256": "87a8f5880ee5f9778acce5931424586cf9b0cba03d90f9516741469ac050ce20",
+    "prediction_match_percentage": 100.0,
+    "maximum_prediction_difference": 0.0,
+    "verification_images": 100,
+    "validation_accuracy": 0.9769345238095238,
+    "test_accuracy": 0.9794642857142857,
+    "permanent_models": [
+        {
+            "model": "Digit",
+            "file": "digit_model.keras",
+            "output_classes": 10,
+            "size_mb": 3.4202957153320312,
+            "status": "verified"
+        },
+        {
+            "model": "English",
+            "file": "english_model.keras",
+            "output_classes": 52,
+            "size_mb": 4.762080192565918,
+            "status": "verified"
+        },
+        {
+            "model": "Arabic",
+            "file": "arabic_model.keras",
+            "output_classes": 28,
+            "size_mb": 6.5060834884643555,
+            "status": "verified"
+        }
+    ],
+    "previous_models_unchanged": true,
+    "arabic_checkpoints_unchanged": true,
+    "export_status": "completed"
+}

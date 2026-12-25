@@ -1,0 +1,14 @@
+Metric,Result (%)
+Initial Test Accuracy,79.2397911137745
+Standard Test Accuracy,87.24766715178495
+Enhanced Test Accuracy,87.42230973375568
+Enhanced Case-Insensitive Accuracy,96.04143480866364
+Weighted F1-Score,85.30272792451802
+Macro F1-Score,75.53565837378923
+Strict Word Accuracy,50.0
+Word Segmentation Count Accuracy,100.0
+Strict Sentence Accuracy,33.33333333333333
+Sentence Word Count Accuracy,100.0
+Character Error Rate,11.822660098522167
+Case-Insensitive CER,5.911330049261084
+Word Error Rate,39.39393939393939

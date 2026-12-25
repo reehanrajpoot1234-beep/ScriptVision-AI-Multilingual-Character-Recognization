@@ -1,0 +1,37 @@
+Category,File,Path,Size Bytes,Status
+Trained Models,digit_model.keras,/content/drive/MyDrive/ScriptVision_AI/models/digit_model.keras,3586440,VERIFIED
+Trained Models,english_model.keras,/content/drive/MyDrive/ScriptVision_AI/models/english_model.keras,4993403,VERIFIED
+Trained Models,english_balanced_model.keras,/content/drive/MyDrive/ScriptVision_AI/models/english_balanced_model.keras,14731272,VERIFIED
+Labels and Configuration,digit_labels.json,/content/drive/MyDrive/ScriptVision_AI/models/digit_labels.json,142,VERIFIED
+Labels and Configuration,english_labels.json,/content/drive/MyDrive/ScriptVision_AI/models/english_labels.json,772,VERIFIED
+Labels and Configuration,english_config.json,/content/drive/MyDrive/ScriptVision_AI/models/english_config.json,3000,VERIFIED
+English Checkpoints,english_best_model.keras,/content/drive/MyDrive/ScriptVision_AI/checkpoints/english_best_model.keras,14732741,VERIFIED
+English Checkpoints,english_finetuned_best.keras,/content/drive/MyDrive/ScriptVision_AI/checkpoints/english_finetuned_best.keras,14731272,VERIFIED
+English Checkpoints,english_advanced_best.keras,/content/drive/MyDrive/ScriptVision_AI/checkpoints/english_advanced_best.keras,14731313,VERIFIED
+Training Reports,english_training_history.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_training_history.csv,1604,VERIFIED
+Training Reports,english_finetuning_history.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_finetuning_history.csv,2059,VERIFIED
+Training Reports,english_advanced_training_history.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_advanced_training_history.csv,2554,VERIFIED
+Training Reports,english_tta_comparison.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_tta_comparison.csv,882,VERIFIED
+Training Reports,english_tta_summary.json,/content/drive/MyDrive/ScriptVision_AI/results/english_tta_summary.json,1579,VERIFIED
+Evaluation Reports,english_metrics.json,/content/drive/MyDrive/ScriptVision_AI/results/english_metrics.json,2420,VERIFIED
+Evaluation Reports,english_final_model_comparison.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_final_model_comparison.csv,611,VERIFIED
+Evaluation Reports,english_classification_report.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_classification_report.csv,3576,VERIFIED
+Evaluation Reports,english_enhanced_classification_report.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_enhanced_classification_report.csv,3628,VERIFIED
+Evaluation Reports,english_class_accuracy.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_class_accuracy.csv,1516,VERIFIED
+Evaluation Reports,english_confusion_pairs.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_confusion_pairs.csv,2543,VERIFIED
+Recognition Reports,english_character_test_results.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_character_test_results.csv,1248,VERIFIED
+Recognition Reports,english_recognition_modes.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_recognition_modes.csv,273,VERIFIED
+Recognition Reports,english_word_test_results.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_word_test_results.csv,892,VERIFIED
+Recognition Reports,english_word_recognition_summary.json,/content/drive/MyDrive/ScriptVision_AI/results/english_word_recognition_summary.json,423,VERIFIED
+Recognition Reports,english_sentence_test_results.csv,/content/drive/MyDrive/ScriptVision_AI/results/english_sentence_test_results.csv,1590,VERIFIED
+Recognition Reports,english_sentence_recognition_summary.json,/content/drive/MyDrive/ScriptVision_AI/results/english_sentence_recognition_summary.json,788,VERIFIED
+English Graphs,english_accuracy.png,/content/drive/MyDrive/ScriptVision_AI/graphs/english_accuracy.png,181554,VERIFIED
+English Graphs,english_loss.png,/content/drive/MyDrive/ScriptVision_AI/graphs/english_loss.png,171957,VERIFIED
+English Graphs,english_confusion_matrix.png,/content/drive/MyDrive/ScriptVision_AI/graphs/english_confusion_matrix.png,229137,VERIFIED
+English Graphs,english_class_accuracy.png,/content/drive/MyDrive/ScriptVision_AI/graphs/english_class_accuracy.png,144757,VERIFIED
+English Graphs,english_model_comparison.png,/content/drive/MyDrive/ScriptVision_AI/graphs/english_model_comparison.png,251439,VERIFIED
+English Graphs,english_tta_comparison.png,/content/drive/MyDrive/ScriptVision_AI/graphs/english_tta_comparison.png,212390,VERIFIED
+English Graphs,english_character_predictions.png,/content/drive/MyDrive/ScriptVision_AI/graphs/english_character_predictions.png,414001,VERIFIED
+English Graphs,english_external_preprocessing.png,/content/drive/MyDrive/ScriptVision_AI/graphs/english_external_preprocessing.png,59558,VERIFIED
+English Graphs,english_word_recognition.png,/content/drive/MyDrive/ScriptVision_AI/graphs/english_word_recognition.png,282036,VERIFIED
+English Graphs,english_sentence_recognition.png,/content/drive/MyDrive/ScriptVision_AI/graphs/english_sentence_recognition.png,533133,VERIFIED

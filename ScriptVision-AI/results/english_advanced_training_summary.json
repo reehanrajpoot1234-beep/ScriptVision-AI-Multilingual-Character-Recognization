@@ -1,0 +1,12 @@
+{
+    "original_validation_accuracy": 0.7896571159362793,
+    "first_finetuning_validation_accuracy": 0.8637574315071106,
+    "advanced_validation_accuracy": 0.8728535175323486,
+    "improvement_percentage_points": 0.9096086025238037,
+    "best_epoch": 25,
+    "completed_epochs": 25,
+    "training_duration_minutes": 40.81511282126109,
+    "number_of_classes": 52,
+    "class_weights": "disabled",
+    "best_model_path": "/content/drive/MyDrive/ScriptVision_AI/checkpoints/english_advanced_best.keras"
+}

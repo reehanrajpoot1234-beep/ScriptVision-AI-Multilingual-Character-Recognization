@@ -1,0 +1,18 @@
+{
+    "dataset": "EMNIST ByClass",
+    "training_images": 317607,
+    "validation_images": 35290,
+    "testing_images": 58405,
+    "classes": 52,
+    "input_shape": [
+        28,
+        28,
+        1
+    ],
+    "batch_size": 128,
+    "normalization": "pixel / 255.0",
+    "orientation_correction": "transpose",
+    "stratified_split": true,
+    "class_weights_enabled": true,
+    "random_seed": 42
+}

@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1120">
+    <title>{% block title %}Dashboard{% endblock %} | ScriptVision AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    {% block styles %}{% endblock %}
+</head>
+<body>
+
+    <div class="app-shell">
+
+        <aside class="sidebar" id="sidebar">
+
+            <a href="{{ url_for('home') }}" class="brand">
+                <div class="brand-icon">S</div>
+                <div>
+                    <div class="brand-name">ScriptVision<span> AI</span></div>
+                    <div class="brand-caption">Handwriting Intelligence</div>
+                </div>
+            </a>
+
+            <div class="nav-label">WORKSPACE</div>
+
+            <nav class="navigation">
+
+                <a href="{{ url_for('home') }}"
+                   class="nav-link {{ 'active' if request.endpoint == 'home' else '' }}">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <rect x="3" y="3" width="7" height="7" rx="1"/>
+                        <rect x="14" y="3" width="7" height="7" rx="1"/>
+                        <rect x="3" y="14" width="7" height="7" rx="1"/>
+                        <rect x="14" y="14" width="7" height="7" rx="1"/>
+                    </svg>
+                    <span>Overview</span>
+                </a>
+
+                <a href="{{ url_for('recognition_page') }}"
+                   class="nav-link {{ 'active' if request.endpoint == 'recognition_page' else '' }}">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5"/>
+                        <path d="M7 8h10M7 12h10M7 16h6"/>
+                    </svg>
+                    <span>Recognition</span>
+                </a>
+
+                <a href="{{ url_for('evaluation_page') }}"
+                   class="nav-link {{ 'active' if request.endpoint == 'evaluation_page' else '' }}">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <path d="M3 3v18h18"/>
+                        <path d="M7 16v-4M12 16V7M17 16V4"/>
+                    </svg>
+                    <span>Model Evaluation</span>
+                </a>
+
+                <a href="{{ url_for('about_page') }}"
+                   class="nav-link {{ 'active' if request.endpoint == 'about_page' else '' }}">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <circle cx="12" cy="12" r="9"/>
+                        <path d="M12 11v6M12 7v1"/>
+                    </svg>
+                    <span>About Project</span>
+                </a>
+
+            </nav>
+
+            <div class="nav-label model-nav-label">AI MODELS</div>
+
+            <div class="sidebar-models">
+                <div><span class="model-dot blue"></span>Digit CNN</div>
+                <div><span class="model-dot purple"></span>English CNN</div>
+                <div><span class="model-dot green"></span>Arabic CNN</div>
+                <div><span class="model-dot orange"></span>Urdu CNN</div>
+            </div>
+
+            <div class="sidebar-bottom">
+
+                <div class="engine-card">
+                    <div class="engine-heading">
+                        <span class="status-dot" id="engine-dot"></span>
+                        <span id="engine-status">Checking engine</span>
+                    </div>
+                    <p id="engine-description">Connecting to local server...</p>
+                </div>
+
+                <div class="sidebar-footer">
+                    ScriptVision AI v{{ app_version }}
+                </div>
+
+            </div>
+
+        </aside>
+
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+        <div class="main-shell">
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+                    <button class="menu-button" id="menu-button" aria-label="Open navigation">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+
+                    <div class="breadcrumb">
+                        Workspace
+                        <span>/</span>
+                        <strong>{% block page_name %}Overview{% endblock %}</strong>
+                    </div>
+                </div>
+
+                <div class="topbar-right">
+                    <div class="device-badge">
+                        <span class="status-dot"></span>
+                        Local CPU Engine
+                    </div>
+                    <div class="avatar">SV</div>
+                </div>
+
+            </header>
+
+            <main class="main-content">
+                {% block content %}{% endblock %}
+            </main>
+
+            <footer class="main-footer">
+                <span>ScriptVision AI — Deep Learning Project</span>
+                <span>Built with TensorFlow, OpenCV & Flask</span>
+            </footer>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+    {% block scripts %}{% endblock %}
+
+</body>
+</html>

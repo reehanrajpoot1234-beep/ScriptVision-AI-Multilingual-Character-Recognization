@@ -1,0 +1,351 @@
+
+{% extends "base.html" %}
+
+{% block title %}Recognition{% endblock %}
+{% block page_name %}Recognition{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <div>
+        <div class="eyebrow">INTELLIGENT RECOGNITION</div>
+        <h1>Handwriting Recognition</h1>
+        <p>Draw or upload handwriting and let the AI recognize it.</p>
+    </div>
+    <div class="outline-badge">CNN Powered</div>
+</section>
+
+<section class="language-selector">
+
+    <button class="language-option active" data-language="digit">
+        <div class="language-icon blue-icon">123</div>
+        <div>
+            <strong>Digits</strong>
+            <span>Numbers 0–9</span>
+        </div>
+    </button>
+
+    <button class="language-option" data-language="english">
+        <div class="language-icon purple-icon">Aa</div>
+        <div>
+            <strong>English</strong>
+            <span>52 classes</span>
+        </div>
+    </button>
+
+    <button class="language-option" data-language="arabic">
+        <div class="language-icon green-icon">ع</div>
+        <div>
+            <strong>Arabic</strong>
+            <span>28 classes</span>
+        </div>
+    </button>
+
+    <button class="language-option" data-language="urdu">
+        <div class="language-icon orange-icon">پ</div>
+        <div>
+            <strong>Urdu</strong>
+            <span>40 classes</span>
+        </div>
+    </button>
+
+</section>
+
+<section class="recognition-settings">
+
+    <div class="form-field">
+        <label for="recognition-mode">Recognition Mode</label>
+        <select id="recognition-mode">
+            <option value="single_digit">Single Digit</option>
+            <option value="multiple_digits">Multiple Digits</option>
+        </select>
+    </div>
+
+    <div class="form-field" id="case-field" hidden>
+        <label for="case-mode">English Letter Case</label>
+        <select id="case-mode">
+            <option value="auto">Automatic Detection</option>
+            <option value="uppercase">Uppercase</option>
+            <option value="lowercase">Lowercase</option>
+        </select>
+    </div>
+
+    <div class="recognition-tip" id="recognition-tip">
+        Write one digit between 0 and 9.
+    </div>
+
+</section>
+
+<section class="recognition-grid">
+
+    <article class="workspace-panel">
+
+        <div class="panel-heading">
+            <div>
+                <h2>Input Workspace</h2>
+                <p>Provide your handwritten input.</p>
+            </div>
+            <span class="panel-tag">INPUT</span>
+        </div>
+
+        <div class="input-tabs">
+            <button class="input-tab active" data-source="canvas">
+                Draw Handwriting
+            </button>
+            <button class="input-tab" data-source="upload">
+                Upload Image
+            </button>
+        </div>
+
+        <div id="canvas-section">
+
+            <div class="canvas-toolbar">
+
+                <button class="tool-button active" id="pen-tool" title="Pen">
+                    Pen
+                </button>
+
+                <button class="tool-button" id="eraser-tool" title="Eraser">
+                    Eraser
+                </button>
+
+                <button class="tool-button" id="undo-tool">
+                    Undo
+                </button>
+
+                <button class="tool-button" id="clear-tool">
+                    Clear
+                </button>
+
+            </div>
+
+            <div class="canvas-container">
+
+                   <canvas
+                    id="drawing-canvas"
+                    width="1400"
+                    height="600"
+                    aria-label="Handwriting drawing canvas">
+                   </canvas>
+
+                <div class="canvas-placeholder" id="canvas-placeholder">
+                    <strong>Write here</strong>
+                    <span>Use your mouse or touch screen</span>
+                </div>
+
+            </div>
+
+            <div class="brush-settings">
+
+                <label for="brush-size">Brush Size</label>
+
+                <input
+                    type="range"
+                    id="brush-size"
+                    min="3"
+                    max="35"
+                    value="14">
+
+                <span id="brush-value">14 px</span>
+
+            </div>
+
+        </div>
+
+        <div id="upload-section" hidden>
+
+            <input
+                type="file"
+                id="image-input"
+                accept=".png,.jpg,.jpeg,.bmp,.webp"
+                hidden>
+
+            <div class="upload-zone" id="upload-zone">
+
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 16V3M7 8l5-5 5 5"/>
+                    <path d="M3 15v5a1 1 0 001 1h16a1 1 0 001-1v-5"/>
+                </svg>
+
+                <h3>Drag and drop your image</h3>
+
+                <p>PNG, JPG, JPEG, BMP or WEBP</p>
+
+                <button class="btn btn-secondary" id="browse-button">
+                    Browse Files
+                </button>
+
+                <small>Maximum request size: 10 MB</small>
+
+            </div>
+
+            <div class="upload-preview" id="upload-preview" hidden>
+
+                <img id="preview-image" alt="Uploaded handwriting">
+
+                <div class="upload-file-info">
+                    <span id="file-name"></span>
+                    <button class="tool-button" id="remove-image">
+                        Remove
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="error-message" id="error-message" role="alert" hidden></div>
+
+        <button class="btn btn-primary recognize-button" id="recognize-button">
+            <span id="recognize-label">Recognize Handwriting</span>
+            <span class="spinner" id="loading-spinner" hidden></span>
+        </button>
+
+        <p class="workspace-note">
+            Predictions are processed locally using your trained CNN models.
+        </p>
+
+    </article>
+
+    <article class="workspace-panel">
+
+        <div class="panel-heading">
+            <div>
+                <h2>Recognition Results</h2>
+                <p>AI predictions and confidence analysis.</p>
+            </div>
+            <span class="panel-tag">OUTPUT</span>
+        </div>
+
+        <div class="result-empty" id="result-empty">
+
+            <div class="empty-icon">Aa</div>
+
+            <h3>Ready to recognize</h3>
+
+            <p>
+                Draw handwriting or upload an image,
+                then click Recognize Handwriting.
+            </p>
+
+        </div>
+
+        <div id="result-content" hidden>
+
+            <div class="result-label">RECOGNIZED TEXT</div>
+
+            <textarea
+                id="recognized-text"
+                class="recognized-text"
+                rows="2"
+                aria-label="Recognized text"></textarea>
+
+            <div class="result-actions">
+
+                <button class="tool-button" id="copy-result">
+                    Copy Text
+                </button>
+
+                <button class="tool-button" id="download-result">
+                    Download Text
+                </button>
+
+                <button class="tool-button" id="reset-result">
+                    Reset
+                </button>
+
+            </div>
+
+            <div class="confidence-panel">
+
+                <div class="confidence-heading">
+                    <span>Average Confidence</span>
+                    <strong id="average-confidence">0%</strong>
+                </div>
+
+                <div class="confidence-track">
+                    <div id="confidence-fill"></div>
+                </div>
+
+                <div class="confidence-caption" id="confidence-level"></div>
+
+            </div>
+
+            <div class="result-metrics">
+
+                <div class="result-metric">
+                    <span>Characters</span>
+                    <strong id="character-count">0</strong>
+                </div>
+
+                <div class="result-metric">
+                    <span>Words</span>
+                    <strong id="word-count">0</strong>
+                </div>
+
+                <div class="result-metric">
+                    <span>Processing Time</span>
+                    <strong id="processing-time">0 ms</strong>
+                </div>
+
+                <div class="result-metric">
+                    <span>Inference Time</span>
+                    <strong id="inference-time">0 ms</strong>
+                </div>
+
+            </div>
+
+            <div class="result-warnings" id="result-warnings"></div>
+
+        </div>
+
+    </article>
+
+</section>
+
+<section id="analysis-section" hidden>
+
+    <div class="section-heading">
+        <div>
+            <h2>Image Processing Analysis</h2>
+            <p>Visual representation of the detected characters.</p>
+        </div>
+    </div>
+
+    <div class="analysis-grid">
+
+        <article class="workspace-panel">
+            <h3>Original Image</h3>
+            <div class="analysis-image">
+                <img id="original-result-image" alt="Original input">
+            </div>
+        </article>
+
+        <article class="workspace-panel">
+            <h3>Character Detection</h3>
+            <div class="analysis-image">
+                <img id="annotated-result-image" alt="Detected character boundaries">
+            </div>
+        </article>
+
+    </div>
+
+    <div class="section-heading">
+        <div>
+            <h2>Individual Character Analysis</h2>
+            <p>Processed CNN inputs and Top-3 predictions.</p>
+        </div>
+    </div>
+
+    <div class="character-grid" id="character-grid"></div>
+
+</section>
+
+<div class="toast-message" id="toast-message" role="status" hidden></div>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/canvas.js') }}"></script>
+{% endblock %}

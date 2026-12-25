@@ -1,0 +1,122 @@
+{
+    "total_pipeline_tests": 11,
+    "passed": 11,
+    "failed": 0,
+    "completed_text_tests": 9,
+    "exact_text_matches": 8,
+    "canvas_test": "PASSED",
+    "upload_test": "PASSED",
+    "blank_image_test": "PASSED",
+    "results": [
+        {
+            "test": "7",
+            "mode": "single_digit",
+            "prediction": "7",
+            "confidence": 100.0,
+            "character_count": 1,
+            "processing_time_ms": 2505.68,
+            "exact_match": true,
+            "status": "PASSED"
+        },
+        {
+            "test": "299",
+            "mode": "multiple_digits",
+            "prediction": "299",
+            "confidence": 100.0,
+            "character_count": 3,
+            "processing_time_ms": 527.38,
+            "exact_match": true,
+            "status": "PASSED"
+        },
+        {
+            "test": "1234567890",
+            "mode": "multiple_digits",
+            "prediction": "1234567890",
+            "confidence": 98.55,
+            "character_count": 10,
+            "processing_time_ms": 758.79,
+            "exact_match": true,
+            "status": "PASSED"
+        },
+        {
+            "test": "001234",
+            "mode": "multiple_digits",
+            "prediction": "001234",
+            "confidence": 97.66,
+            "character_count": 6,
+            "processing_time_ms": 410.97,
+            "exact_match": true,
+            "status": "PASSED"
+        },
+        {
+            "test": "A",
+            "mode": "english_character",
+            "prediction": "A",
+            "confidence": 99.99,
+            "character_count": 1,
+            "processing_time_ms": 6378.77,
+            "exact_match": true,
+            "status": "PASSED"
+        },
+        {
+            "test": "b",
+            "mode": "english_character",
+            "prediction": "b",
+            "confidence": 99.99,
+            "character_count": 1,
+            "processing_time_ms": 102.85,
+            "exact_match": true,
+            "status": "PASSED"
+        },
+        {
+            "test": "HELLO",
+            "mode": "english_word",
+            "prediction": "HELLO",
+            "confidence": 99.92,
+            "character_count": 5,
+            "processing_time_ms": 560.55,
+            "exact_match": true,
+            "status": "PASSED"
+        },
+        {
+            "test": "HELLO WORLD",
+            "mode": "english_sentence",
+            "prediction": "HELLO WORLD",
+            "confidence": 99.92,
+            "character_count": 10,
+            "processing_time_ms": 1683.12,
+            "exact_match": true,
+            "status": "PASSED"
+        },
+        {
+            "test": "hello world",
+            "mode": "english_sentence",
+            "prediction": "heiio worid",
+            "confidence": 87.09,
+            "character_count": 10,
+            "processing_time_ms": 1898.56,
+            "exact_match": false,
+            "status": "PASSED"
+        },
+        {
+            "test": "Arabic sample",
+            "mode": "arabic_character",
+            "prediction": "ب",
+            "confidence": 100.0,
+            "character_count": 1,
+            "processing_time_ms": 2348.95,
+            "exact_match": null,
+            "status": "PASSED"
+        },
+        {
+            "test": "Urdu sample",
+            "mode": "urdu_character",
+            "prediction": "ب",
+            "confidence": 99.98,
+            "character_count": 1,
+            "processing_time_ms": 2212.54,
+            "exact_match": null,
+            "status": "PASSED"
+        }
+    ]
+}

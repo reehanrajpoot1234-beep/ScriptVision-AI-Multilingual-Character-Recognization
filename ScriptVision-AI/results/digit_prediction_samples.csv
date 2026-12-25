@@ -1,0 +1,21 @@
+Actual Digit,Predicted Digit,Confidence (%),Correct
+1,1,99.99,True
+1,1,100.0,True
+4,4,100.0,True
+8,8,100.0,True
+1,1,99.99,True
+7,7,99.64,True
+1,1,100.0,True
+3,3,100.0,True
+2,2,100.0,True
+9,9,100.0,True
+5,5,99.41,True
+2,2,100.0,True
+2,2,100.0,True
+7,7,100.0,True
+6,6,99.37,True
+5,5,100.0,True
+2,2,99.99,True
+5,5,100.0,True
+5,5,100.0,True
+4,4,100.0,True

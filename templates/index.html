@@ -1,0 +1,245 @@
+
+{% extends "base.html" %}
+
+{% block title %}Overview{% endblock %}
+{% block page_name %}Overview{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <div>
+        <div class="eyebrow">AI RECOGNITION WORKSPACE</div>
+        <h1>Overview</h1>
+        <p>Welcome to your multilingual handwriting recognition platform.</p>
+    </div>
+    <div class="outline-badge">Deep Learning Project</div>
+</section>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-tag">
+            <span class="status-dot"></span>
+            Powered by Deep Learning
+        </div>
+
+        <h2>Transform handwriting<br>into <span>digital intelligence.</span></h2>
+
+        <p>
+            Recognize handwritten digits, English text, Arabic and Urdu
+            characters using four specialized convolutional neural networks.
+        </p>
+
+        <div class="hero-actions">
+            <a href="{{ url_for('recognition_page') }}" class="btn btn-primary">
+                Start Recognition
+                <span>→</span>
+            </a>
+
+            <a href="{{ url_for('evaluation_page') }}" class="btn btn-secondary">
+                View Model Performance
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="art-center">AI</div>
+
+        <div class="floating-symbol symbol-one">123</div>
+        <div class="floating-symbol symbol-two">Aa</div>
+        <div class="floating-symbol symbol-three">ع</div>
+        <div class="floating-symbol symbol-four">پ</div>
+
+    </div>
+
+</section>
+
+<section class="stats-grid">
+
+    <article class="stat-card">
+        <div class="stat-icon blue-icon">CNN</div>
+        <div class="stat-value">4</div>
+        <div class="stat-label">Trained Models</div>
+        <div class="stat-caption">Specialized neural networks</div>
+    </article>
+
+    <article class="stat-card">
+        <div class="stat-icon purple-icon">Aa</div>
+        <div class="stat-value">130</div>
+        <div class="stat-label">Character Classes</div>
+        <div class="stat-caption">Across all recognition models</div>
+    </article>
+
+    <article class="stat-card">
+        <div class="stat-icon green-icon">07</div>
+        <div class="stat-value">7</div>
+        <div class="stat-label">Recognition Modes</div>
+        <div class="stat-caption">Characters, words and numbers</div>
+    </article>
+
+    <article class="stat-card">
+        <div class="stat-icon orange-icon">CPU</div>
+        <div class="stat-value">Local</div>
+        <div class="stat-label">AI Inference</div>
+        <div class="stat-caption">No external prediction API</div>
+    </article>
+
+</section>
+
+<section class="section-heading">
+    <div>
+        <h2>Recognition Models</h2>
+        <p>Choose a specialized handwriting recognition model.</p>
+    </div>
+    <a href="{{ url_for('evaluation_page') }}" class="text-link">
+        Model evaluation →
+    </a>
+</section>
+
+<section class="models-grid">
+
+    <article class="model-card digit-card">
+
+        <div class="model-card-top">
+            <div class="language-icon blue-icon">123</div>
+            <span class="availability" data-model="digit">Checking</span>
+        </div>
+
+        <h3>Digit Recognition</h3>
+        <p>Recognize individual digits and sequences of handwritten numbers.</p>
+
+        <div class="model-sample">0 1 2 3 4 5 6 7 8 9</div>
+
+        <div class="model-details">
+            <div><span>Dataset</span><strong>MNIST</strong></div>
+            <div><span>Classes</span><strong>10</strong></div>
+            <div><span>Input</span><strong>28 × 28</strong></div>
+        </div>
+
+        <a class="model-button"
+           href="{{ url_for('recognition_page', mode='single_digit') }}">
+            Recognize Digits <span>→</span>
+        </a>
+
+    </article>
+
+    <article class="model-card english-card">
+
+        <div class="model-card-top">
+            <div class="language-icon purple-icon">Aa</div>
+            <span class="availability" data-model="english">Checking</span>
+        </div>
+
+        <h3>English Recognition</h3>
+        <p>Recognize uppercase and lowercase letters, words and single-line text.</p>
+
+        <div class="model-sample">A B C D a b c d</div>
+
+        <div class="model-details">
+            <div><span>Dataset</span><strong>EMNIST</strong></div>
+            <div><span>Classes</span><strong>52</strong></div>
+            <div><span>Input</span><strong>28 × 28</strong></div>
+        </div>
+
+        <a class="model-button"
+           href="{{ url_for('recognition_page', mode='english_character') }}">
+            Recognize English <span>→</span>
+        </a>
+
+    </article>
+
+    <article class="model-card arabic-card">
+
+        <div class="model-card-top">
+            <div class="language-icon green-icon">ع</div>
+            <span class="availability" data-model="arabic">Checking</span>
+        </div>
+
+        <h3>Arabic Recognition</h3>
+        <p>Recognize individual handwritten Arabic alphabet characters.</p>
+
+        <div class="model-sample script-sample" dir="rtl">ا ب ت ث ج ح خ</div>
+
+        <div class="model-details">
+            <div><span>Dataset</span><strong>AHCD</strong></div>
+            <div><span>Classes</span><strong>28</strong></div>
+            <div><span>Input</span><strong>32 × 32</strong></div>
+        </div>
+
+        <a class="model-button"
+           href="{{ url_for('recognition_page', mode='arabic_character') }}">
+            Recognize Arabic <span>→</span>
+        </a>
+
+    </article>
+
+    <article class="model-card urdu-card">
+
+        <div class="model-card-top">
+            <div class="language-icon orange-icon">پ</div>
+            <span class="availability" data-model="urdu">Checking</span>
+        </div>
+
+        <h3>Urdu Recognition</h3>
+        <p>Recognize isolated Urdu characters using a dedicated CNN model.</p>
+
+        <div class="model-sample script-sample" dir="rtl">ا ب پ ت ٹ ث ج</div>
+
+        <div class="model-details">
+            <div><span>Dataset</span><strong>UHaT</strong></div>
+            <div><span>Classes</span><strong>40</strong></div>
+            <div><span>Input</span><strong>32 × 32</strong></div>
+        </div>
+
+        <a class="model-button"
+           href="{{ url_for('recognition_page', mode='urdu_character') }}">
+            Recognize Urdu <span>→</span>
+        </a>
+
+    </article>
+
+</section>
+
+<section class="section-heading">
+    <div>
+        <h2>How It Works</h2>
+        <p>From handwritten input to intelligent recognition.</p>
+    </div>
+</section>
+
+<section class="workflow-grid">
+
+    <article class="workflow-card">
+        <div class="step-number">01</div>
+        <h3>Provide Input</h3>
+        <p>Draw directly on the canvas or upload a handwritten image.</p>
+    </article>
+
+    <article class="workflow-card">
+        <div class="step-number">02</div>
+        <h3>Preprocessing</h3>
+        <p>Convert, crop, resize and normalize the input image.</p>
+    </article>
+
+    <article class="workflow-card">
+        <div class="step-number">03</div>
+        <h3>CNN Inference</h3>
+        <p>Extract visual features and classify individual characters.</p>
+    </article>
+
+    <article class="workflow-card">
+        <div class="step-number">04</div>
+        <h3>View Results</h3>
+        <p>Explore predictions, confidence scores and character analysis.</p>
+    </article>
+
+</section>
+
+{% endblock %}

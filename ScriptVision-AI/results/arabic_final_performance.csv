@@ -1,0 +1,7 @@
+Metric,Percentage
+Validation Accuracy,97.69345238095238
+Test Accuracy,97.94642857142857
+Weighted F1-Score,97.94105471131408
+Macro F1-Score,97.9410547113141
+Top-3 Accuracy,99.82143044471741
+Lowest Test Character Accuracy,91.66666666666666

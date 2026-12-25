@@ -1,0 +1,11 @@
+{
+    "words_tested": 12,
+    "strict_word_accuracy": 0.5,
+    "case_insensitive_word_accuracy": 0.6666666666666666,
+    "segmentation_count_accuracy": 1.0,
+    "average_confidence": 0.8767060694959429,
+    "recognition_mode": "enhanced",
+    "test_type": "Synthetic words assembled from EMNIST test characters",
+    "case_mode_selection": "Selected using known test word casing",
+    "connected_cursive_supported": false
+}

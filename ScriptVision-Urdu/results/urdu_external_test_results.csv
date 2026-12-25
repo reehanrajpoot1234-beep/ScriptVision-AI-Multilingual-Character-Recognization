@@ -1,0 +1,10 @@
+﻿Image File,Actual Class ID,Actual Character,Actual Class Name,Predicted Class ID,Predicted Character,Predicted Class Name,Confidence Percentage,Correct
+urdu_class_00.png,0,ا,alif,0,ا,alif,99.9334716796875,True
+urdu_class_02.png,2,ب,baa,2,ب,baa,99.7733154296875,True
+urdu_class_03.png,3,پ,paa,3,پ,paa,99.99984741210938,True
+urdu_class_07.png,7,ج,jeem,7,ج,jeem,99.9888687133789,True
+urdu_class_12.png,12,ڈ,dhaal,12,ڈ,dhaal,99.92044830322266,True
+urdu_class_22.png,22,ط,twa,22,ط,twa,99.99868774414062,True
+urdu_class_30.png,30,ل,laam,30,ل,laam,84.1878433227539,True
+urdu_class_35.png,35,ہ,haa2,35,ہ,haa2,99.98944091796875,True
+urdu_class_39.png,39,ے,bari yaa,39,ے,bari yaa,99.88363647460938,True
