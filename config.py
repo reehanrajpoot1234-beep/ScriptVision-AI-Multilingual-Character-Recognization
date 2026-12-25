@@ -24,7 +24,10 @@ STATIC_DIR = BASE_DIR / "static"
 UPLOAD_DIR = STATIC_DIR / "uploads"
 TEMPLATE_DIR = BASE_DIR / "templates"
 
-UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
+try:
+    UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
+except OSError:
+    pass
 
 CPU_THREADS = 4
 INTER_OP_THREADS = 2

@@ -10,8 +10,11 @@ import time
 import threading
 
 import numpy as np
-import tensorflow as tf
-import keras
+try:
+    from ai_edge_litert.interpreter import Interpreter
+except ImportError:
+    import tensorflow as tf
+    Interpreter = tf.lite.Interpreter
 
 from config import (
     MODEL_CONFIG,
@@ -23,16 +26,20 @@ from config import (
     get_labels_path
 )
 
-try:
-    tf.config.threading.set_intra_op_parallelism_threads(
-        CPU_THREADS
-    )
+class TFLiteModel:
 
-    tf.config.threading.set_inter_op_parallelism_threads(
-        INTER_OP_THREADS
-    )
-except RuntimeError:
-    pass
+    def __init__(self, path):
+        self.net = Interpreter(model_path=str(path), num_threads=CPU_THREADS)
+        self.net.allocate_tensors()
+        self.input = self.net.get_input_details()[0]
+        self.output = self.net.get_output_details()[0]
+        self.input_shape = tuple(self.input["shape"])
+        self.output_shape = tuple(self.output["shape"])
+
+    def __call__(self, image, training=False):
+        self.net.set_tensor(self.input["index"], image)
+        self.net.invoke()
+        return self.net.get_tensor(self.output["index"])
 
 
 class ModelManager:
@@ -98,10 +105,7 @@ class ModelManager:
 
             start = time.perf_counter()
 
-            model = keras.models.load_model(
-                model_path,
-                compile=False
-            )
+            model = TFLiteModel(model_path.with_suffix(".tflite"))
 
             size = config["input_size"]
 
@@ -140,7 +144,6 @@ class ModelManager:
                 self.active_language = None
                 self.loading_time = 0.0
 
-                keras.backend.clear_session()
                 gc.collect()
 
     def prepare_input(self, image, language):
@@ -221,7 +224,7 @@ class ModelManager:
             probabilities = model(
                 image,
                 training=False
-            ).numpy()[0]
+            )[0]
 
             inference_time = (
                 time.perf_counter() - start
